@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Install the walkie engine and the walkie Claude Code plugin.">
 <title>Walkie Installation</title>
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&family=Geist+Mono:wght@400;500;600&display=swap">
 <style>
   :root {
@@ -41,8 +44,7 @@
   .top-inner, main { max-width: 760px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
   .top-inner { height: 56px; display: flex; align-items: center; gap: 16px; }
   .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: -0.02em; text-decoration: none; }
-  .mark { width: 18px; height: 18px; border: 1.5px solid var(--ink); border-radius: 3px; position: relative; }
-  .mark::after { content: ""; position: absolute; left: 3px; top: 3px; width: 9px; height: 9px; background: var(--accent); border-radius: 1px; }
+  .mark { display: block; width: 22px; height: 22px; }
   .chip { font-family: var(--font-mono); font-size: 12px; color: var(--muted); border: 1px solid var(--rule-strong); border-radius: 4px; padding: 1px 6px; }
   .top nav { margin-left: auto; display: flex; gap: 18px; font-size: 13px; color: var(--muted); }
   .top nav a { text-decoration: none; }
@@ -89,7 +91,7 @@
 
 <header class="top">
   <div class="top-inner">
-    <a class="brand" href="#top"><span class="mark" aria-hidden="true"></span>walkie</a>
+    <a class="brand" href="#top"><img class="mark" src="favicon.svg" alt="" width="22" height="22">walkie</a>
     <span class="chip">0.1.1-alpha</span>
     <nav>
       <a href="https://github.com/nijicha/walkie-engine/blob/main/CHANGELOG.md">Changelog</a>
