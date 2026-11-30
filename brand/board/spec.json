@@ -1,0 +1,39 @@
+{
+  "brand": "walkie",
+  "tagline": "Slow, narrated videos of one code change",
+  "brief": "Walkie records an app, speaks the narration with an on-device voice (Thai or English) and builds an MP4 for people outside engineering. The mark has to cover the engine (command line, docs, Homebrew) and the Mac app, and say: automatic, it speaks.",
+  "adjectives": [
+    "clear",
+    "friendly",
+    "automatic",
+    "spoken"
+  ],
+  "criteria": "Success: reads as a w at 16 px, says voice without a microphone or a play button, works in one colour, and fits the black / paper / orange look the videos already use.",
+  "industry": "software",
+  "brand_color": "#ff4f00",
+  "greyscale": false,
+  "designer": "walkie",
+  "round": "final",
+  "concepts": [
+    {
+      "name": "Caption frame",
+      "symbol": "../logo/walkie-symbol.svg",
+      "lockup": "../logo/walkie-horizontal.svg",
+      "idea": "A walkie frame: the w on screen, and under it a line of caption text turning into voice.",
+      "rationale": [
+        "Text-to-speech in one glance: a text dash becomes voice bars",
+        "The w and the bars share LINE Seed Sans TH's weight and soft corners",
+        "The frame is the video; on macOS the app tile becomes the frame"
+      ],
+      "symbol_on_tile": "../logo/walkie-glyph-white.svg",
+      "lockup_on_dark": "../logo/walkie-horizontal-reversed.svg",
+      "tile_color": "#ff4f00"
+    }
+  ],
+  "recommendation": "Caption frame in signal orange: orange tile for the Mac app, ink tile with orange voice for the engine.",
+  "next_steps": [
+    "Use the favicon and icons in the docs site",
+    "Set the Mac app's icon from app/walkie.icns (or app/layers in Icon Composer)",
+    "Trademark search before wide release"
+  ]
+}

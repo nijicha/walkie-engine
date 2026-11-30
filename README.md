@@ -1,3 +1,8 @@
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="brand/logo/walkie-horizontal-reversed.svg">
+  <img src="brand/logo/walkie-horizontal.svg" alt="walkie" height="56">
+</picture>
+
 # Walkie engine
 
 Walkie makes **walkies**: slow, narrated videos of one code change, for people outside engineering (support, operations, organizers). This repo is the engine: it records the app, speaks the narration and builds the MP4. An agent drives it through the [walkie plugin](https://github.com/nijicha/skills/tree/main/plugins/walkie) for Claude Code.
